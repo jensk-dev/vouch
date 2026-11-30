@@ -6,7 +6,7 @@ loom = "1.18-SNAPSHOT"
 fabric-loader = "0.19.5"
 loader-junit = "0.19.5"
 fabric-api = "0.164.0+26.3"
-permissions-api = "0.7.0"
+permissions-api = "0.7.2"
 sqlite-jdbc = "3.54.1.0"
 
 [libraries]
